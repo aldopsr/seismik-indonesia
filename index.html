@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pemetaan Zona Rawan Gempa Indonesia | Analisis Frekuensi–Magnitudo</title>
+  <title>Peta Kerawanan Gempa Indonesia | Kelompok 8 Big Data</title>
   <style>
     :root {
       color-scheme: light;
@@ -487,11 +487,11 @@
       </a>
       <nav class="section-nav" aria-label="Navigasi informasi">
         <a href="#cerita" aria-current="location"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg><span>Ringkasan</span></a>
-        <a href="#temuan-utama"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Temuan utama</span></a>
-        <a href="#peta-daerah"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6zm6-3v15m6-12v15"/></svg><span>Cek wilayah</span></a>
-        <a href="#perbandingan"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9m5 11V4m6 16v-8m5 8V7"/></svg><span>Prioritas</span></a>
-        <a href="#frekuensi-magnitudo"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M6 8l5 3 4 4 6 3"/></svg><span>Pola gempa</span></a>
-        <a href="#penggunaan"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m10-14a4 4 0 1 0-8 0 4 4 0 0 0 8 0m8 14v-2a4 4 0 0 0-3-3.9M16 3a4 4 0 0 1 0 8"/></svg><span>Penggunaan</span></a>
+        <a href="#cara-kerja"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Cara Kerja</span></a>
+        <a href="#peta-daerah"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6zm6-3v15m6-12v15"/></svg><span>Cek Daerahmu</span></a>
+        <a href="#perbandingan"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9m5 11V4m6 16v-8m5 8V7"/></svg><span>Bandingkan Risiko</span></a>
+        <a href="#validasi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg><span>Bukti &amp; Validasi</span></a>
+        <a href="#penggunaan"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m10-14a4 4 0 1 0-8 0 4 4 0 0 0 8 0m8 14v-2a4 4 0 0 0-3-3.9M16 3a4 4 0 0 1 0 8"/></svg><span>Pengguna</span></a>
       </nav>
       <div class="header-actions">
         <button type="button" id="theme-toggle" class="btn-control">Mode Gelap</button>
@@ -505,79 +505,128 @@
     <section id="cerita" class="hero-panel" aria-labelledby="h-cerita">
       <div class="hero-layout">
         <div>
-      <p class="eyebrow">Proyek Big Data Kelompok 8 &middot; Analisis Seismisitas Indonesia</p>
-      <h1 id="h-cerita">Pemetaan Zona Rawan Gempa Indonesia</h1>
-      <p class="research-subtitle">Analisis pola frekuensi–magnitudo berbasis Big Data, 1960–2024</p>
-      <p class="lead-copy">Kenali wilayah prioritas mitigasi berdasarkan catatan gempa Indonesia.</p>
-
-
+          <p class="eyebrow">Proyek Big Data Kelompok 8 &middot; Peta Kerawanan Gempa Indonesia (1960 s.d. 2024)</p>
+          <h1 id="h-cerita">Di Mana Gempa Paling Sering dan Paling Mengancam Warga Indonesia?</h1>
+          <p class="lead-copy">
+            Kami mengolah <strong>314.023 catatan gempa</strong> (1960 s.d. 2024) dan membagi seluruh Indonesia menjadi <strong>7.017 petak sarang lebah</strong> berukuran sama (~253 km&sup2;). Tiap petak diberi <strong>skor bahaya 0 sampai 100</strong> agar mudah melihat wilayah paling aktif berguncang, daerah padat penduduk yang paling terancam, dan zona potensi tsunami.
+          </p>
         </div>
       </div>
+
       <div class="kpi-grid research-kpis">
-        <article class="kpi-card"><p class="kpi-label">Gempa dianalisis</p><p class="kpi-value num">314.023</p><p class="kpi-desc">Catatan bersih dari 322.961 kejadian</p></article>
-        <article class="kpi-card"><p class="kpi-label">Periode katalog</p><p class="kpi-value num">1960–2024</p><p class="kpi-desc">65 tahun catatan kegempaan</p></article>
-        <article class="kpi-card"><p class="kpi-label">Sel H3 aktif</p><p class="kpi-value num">7.017</p><p class="kpi-desc">Petak ~253 km² · minimal 10 catatan gempa</p></article>
-      </div>
-      <details class="data-note"><summary>Catatan data dan metode</summary><p>Unit analisis berupa petak H3 seluas sekitar 253 km² dengan minimal 10 catatan gempa. Mc operasional 4,0 dan b-value nasional 0,7014. Skor 0–100 menunjukkan peringkat relatif dalam model, bukan persentase peluang gempa atau korban.</p></details>
-    </section>
-
-    <section id="temuan-utama" class="section-block" aria-labelledby="h-temuan">
-      <div class="section-head"><h2 id="h-temuan" class="section-title">Temuan utama</h2><p class="section-desc">Pilih analisis untuk melihat wilayah prioritas.</p></div>
-      <div class="priority-grid">
-        <article class="panel priority-card" data-analysis="top20">
-          <h3>Bahaya alam</h3>
-          <p class="priority-result">Maluku Utara</p>
-          <p>17 dari 20 petak dengan skor bahaya tertinggi.</p>
-          <details class="question-method"><summary>Cara membaca</summary><p>SHI menggabungkan jumlah gempa, proporsi gempa dangkal, nilai b, dan magnitudo maksimum. Mayoritas petak teratas berada di laut.</p></details>
-          <a class="btn-link" href="#perbandingan" data-priority="top20" aria-label="Lihat wilayah untuk bahaya alam">Lihat wilayah <span aria-hidden="true">↗</span></a>
+        <article class="kpi-card">
+          <p class="kpi-label">Data Gempa Dipakai</p>
+          <p class="kpi-value num">314.023</p>
+          <p class="kpi-desc">Catatan bersih 1960 s.d. 2024 (disaring dari 322.961 data mentah)</p>
         </article>
-        <article class="panel priority-card" data-analysis="srei">
-          <h3>Risiko penduduk</h3>
-          <p class="priority-result">Banten &amp; Jawa Barat</p>
-          <p>Prioritas lain mencakup Bali dan DI Yogyakarta.</p>
-          <details class="question-method"><summary>Cara membaca</summary><p>SREI menggabungkan bahaya dan paparan penduduk. Skor menggunakan kepadatan penduduk provinsi serta bobot lokasi. Model belum menghitung korban atau kerentanan bangunan.</p></details>
-          <a class="btn-link" href="#perbandingan" data-priority="srei" aria-label="Lihat wilayah untuk risiko penduduk">Lihat wilayah <span aria-hidden="true">↗</span></a>
+        <article class="kpi-card">
+          <p class="kpi-label">Petak Sarang Lebah</p>
+          <p class="kpi-value num">7.017 petak</p>
+          <p class="kpi-desc">Luas ~253 km&sup2; per petak (seukuran setengah Jakarta), min. 10 gempa</p>
         </article>
-        <article class="panel priority-card" data-analysis="tsunami">
-          <h3>Kajian tsunami</h3>
-          <p class="priority-result">74 <small>petak laut</small></p>
-          <p>Teratas di Aceh, Bengkulu, dan Sumatera Barat.</p>
-          <details class="question-method"><summary>Cara membaca</summary><p>Sel laut disaring berdasarkan proporsi gempa dangkal ≥ 50% dan riwayat M ≥ 6,5 setelah koreksi magnitudo rujukan. Skor belum menghitung tinggi gelombang atau jangkauan genangan.</p></details>
-          <a class="btn-link" href="#perbandingan" data-priority="tsunami" aria-label="Lihat wilayah untuk kajian tsunami">Lihat wilayah <span aria-hidden="true">↗</span></a>
+        <article class="kpi-card">
+          <p class="kpi-label">Puncak Aktivitas Alam</p>
+          <p class="kpi-value">Maluku Utara (83,5)</p>
+          <p class="kpi-desc">17 dari 20 petak paling aktif ada di Maluku Utara, mayoritas di laut</p>
         </article>
-        <article class="panel priority-card" data-analysis="gap">
-          <h3>Kandidat seismic gap</h3>
-          <p class="priority-result">1.205 <small>petak</small></p>
-          <p>Lokasi untuk pemeriksaan seismik lebih lanjut.</p>
-          <details class="question-method"><summary>Cara membaca</summary><p>Kriteria proyek memakai b terukur < 0,75, riwayat M ≥ 5,5, dan tanpa catatan M ≥ 6,0 selama 2005–2024. Konfirmasi akumulasi tegangan memerlukan data tambahan.</p></details>
-          <a class="btn-link" href="#perbandingan" data-priority="gap" aria-label="Lihat wilayah untuk kandidat seismic gap">Lihat wilayah <span aria-hidden="true">↗</span></a>
+        <article class="kpi-card">
+          <p class="kpi-label">Paling Mengancam Warga</p>
+          <p class="kpi-value">Banten &amp; Jawa Barat</p>
+          <p class="kpi-desc">Saat digabung kepadatan penduduk, ancaman nyawa bergeser ke Jawa &amp; Bali</p>
         </article>
       </div>
+
+      <details class="data-note">
+        <summary>Catatan singkat cara membaca skor</summary>
+        <p>Skor 0 sampai 100 adalah peringkat relatif kerawanan berdasarkan data historis 65 tahun (bukan persentase peluang gempa besok). Batas analisis menggunakan magnitudo minimal 4,0 dengan nilai b nasional 0,7014.</p>
+      </details>
+
+      <div id="temuan-utama" style="margin-top:20px;">
+        <div class="priority-grid">
+          <article class="panel priority-card" data-analysis="top20">
+            <h3>1. Bahaya Alam Murni</h3>
+            <p class="priority-result">Maluku Utara</p>
+            <p>17 dari 20 petak paling sering dan kuat berguncang berada di sini (mayoritas di lepas pantai).</p>
+            <a class="btn-link" href="#perbandingan" data-priority="top20" aria-label="Lihat daftar bahaya alam">Lihat daftarnya <span aria-hidden="true">&#8599;</span></a>
+          </article>
+          <article class="panel priority-card" data-analysis="srei">
+            <h3>2. Ancaman ke Penduduk</h3>
+            <p class="priority-result">Banten &amp; Jawa Barat</p>
+            <p>Disusul Bali dan DI Yogyakarta karena gempa dangkal bertemu dengan permukiman padat.</p>
+            <a class="btn-link" href="#perbandingan" data-priority="srei" aria-label="Lihat daftar risiko penduduk">Lihat daftarnya <span aria-hidden="true">&#8599;</span></a>
+          </article>
+          <article class="panel priority-card" data-analysis="tsunami">
+            <h3>3. Zona Potensi Tsunami</h3>
+            <p class="priority-result">74 <small>petak laut</small></p>
+            <p>Paling tinggi di lepas pantai Aceh, Bengkulu, dan Sumatera Barat (laut dangkal dengan histori M &ge; 6,5).</p>
+            <a class="btn-link" href="#perbandingan" data-priority="tsunami" aria-label="Lihat daftar potensi tsunami">Lihat daftarnya <span aria-hidden="true">&#8599;</span></a>
+          </article>
+          <article class="panel priority-card" data-analysis="gap">
+            <h3>4. Zona Menyimpan Tegangan</h3>
+            <p class="priority-result">1.205 <small>petak</small></p>
+            <p>Area yang tegangan batuannya tinggi namun belum melepas gempa M &ge; 6,0 sejak 2005 (kandidat <em>seismic gap</em>).</p>
+            <a class="btn-link" href="#perbandingan" data-priority="gap" aria-label="Lihat daftar kandidat seismic gap">Lihat daftarnya <span aria-hidden="true">&#8599;</span></a>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- BAGIAN 3: CEK DAERAHMU (PETA INTERAKTIF + PENERJEMAH) -->
+    <!-- BAGIAN 2: CARA KERJA SINGKAT -->
+    <section id="cara-kerja" class="section-block" aria-labelledby="h-alur">
+      <div class="section-head">
+        <h2 id="h-alur" class="section-title">Bagaimana Peta Ini Dibuat?</h2>
+        <p class="section-desc">
+          Metode pengelompokan biasa seperti K-Means membentuk bulatan, padahal jalur patahan Indonesia membentang memanjang dan melengkung. Karena itu, kami membagi peta menjadi jaring sarang lebah (Uber H3) yang seragam dalam 4 tahap sederhana.
+        </p>
+      </div>
+
+      <div class="steps-row">
+        <div class="step-card">
+          <span class="step-badge">Tahap 1</span>
+          <h3>Saring Data 1960 s.d. 2024</h3>
+          <p>Menyaring 322.961 catatan mentah menjadi <strong>314.023 gempa bersih</strong> dari era sensor modern menggunakan PySpark.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-badge">Tahap 2</span>
+          <h3>Bagi Jadi 7.017 Sarang Lebah</h3>
+          <p>Setiap titik gempa masuk ke petak heksagon (~253 km&sup2;) yang dipisahkan mana darat (39,3%) dan mana laut (60,7%).</p>
+        </div>
+        <div class="step-card">
+          <span class="step-badge">Tahap 3</span>
+          <h3>Beri Skor 0 sampai 100</h3>
+          <p>Tiap petak dinilai dari 4 hal: seberapa sering gempa, seberapa dangkal, kekuatan terbesar, dan tegangan batuan sekitar.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-badge">Tahap 4</span>
+          <h3>Gabung Penduduk &amp; Uji Ulang</h3>
+          <p>Menggabungkan kepadatan penduduk BPS, memisahkan 58,3% gempa susulan, dan mengkalibrasi 7 gempa raksasa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN 3: CEK DAERAHMU (PETA INTERAKTIF + PROFIL PETAK) -->
     <section id="peta-daerah" class="section-block" aria-labelledby="h-peta">
       <div class="section-head">
-        <h2 id="h-peta" class="section-title">Peta wilayah</h2>
+        <h2 id="h-peta" class="section-title">Cek Daerahmu di Peta Indonesia</h2>
         <p class="section-desc">
-          Cari provinsi, lalu pilih lapisan analisis.
+          Ketik nama kota atau provinsi untuk memperbesar peta dan melihat ringkasannya. Anda juga bisa mengganti lapisan warna peta untuk melihat jumlah gempa atau tegangan batuan.
         </p>
       </div>
 
       <div class="map-workspace">
         <div class="panel">
           <div class="layer-toolbar">
-            <label for="map-layer">Lapisan peta</label>
+            <label for="map-layer">Tampilkan warna peta berdasarkan:</label>
             <select id="map-layer" class="select-input">
-              <option value="shi">Indeks bahaya (SHI)</option>
-              <option value="events">Jumlah gempa</option>
-              <option value="b">b-value terukur</option>
+              <option value="shi">Skor Bahaya Gabungan (0 s.d. 100)</option>
+              <option value="events">Seberapa Sering Gempa Terjadi</option>
+              <option value="b">Tegangan Batuan (Nilai b Terukur)</option>
             </select>
           </div>
           <div class="region-toolbar">
             <div class="search-box">
               <label for="region-search" class="sr-only">Cari kota atau provinsi</label>
-              <input type="search" id="region-search" class="text-input" list="region-suggestions" placeholder="Cari kota atau provinsi" autocomplete="off">
+              <input type="search" id="region-search" class="text-input" list="region-suggestions" placeholder="Ketik kota atau provinsi (mis. Bandung, Aceh, Bali)..." autocomplete="off">
               <datalist id="region-suggestions"></datalist>
               <button type="button" id="region-search-btn" class="btn-control btn-primary">Cari</button>
             </div>
@@ -589,10 +638,8 @@
           <svg id="overview-map-svg" viewBox="0 0 720 270" role="img" aria-label="Peta kerawanan gempa seluruh Indonesia berbasis 7.017 petak H3">
             <rect width="720" height="270" fill="var(--map-water)" />
             <path id="overview-land" fill="var(--map-land)" stroke="var(--map-stroke)" stroke-width="0.8" stroke-linejoin="round" />
-
-
             <g class="hazard-layer" aria-hidden="true"></g>
-           <g id="overview-map-markers"></g>
+            <g id="overview-map-markers"></g>
           </svg>
 
           <div class="map-legend" id="research-map-legend" aria-label="Legenda lapisan peta"></div>
@@ -601,48 +648,49 @@
         </div>
 
         <aside id="penjelas-kanal" class="profile-card" aria-labelledby="h-rapor">
-          <h3 id="h-rapor" class="panel-title">Profil petak <span id="question-cell-rank">#1</span></h3>
+          <h3 id="h-rapor" class="panel-title">Bedah 4 Indikator Petak <span id="question-cell-rank">#1</span></h3>
           <p class="panel-sub" id="profile-location-sub">Maluku Utara (Lepas pantai)</p>
 
           <label for="cell-selector" class="sr-only">Pilih petak contoh</label>
           <select id="cell-selector" class="select-input"></select>
 
           <svg id="channel-svg" class="profile-bars" viewBox="0 0 330 156" width="330" height="156" role="img" aria-label="Grafik 4 komponen nilai bahaya petak terpilih"></svg>
-          <p class="panel-sub" style="margin:0;">Skala 0 sampai 100. Garis tegak menandai rata-rata nasional.</p>
+          <p class="panel-sub" style="margin:0;">Skala 0 sampai 100. Garis putus-putus menandai rata-rata seluruh Indonesia.</p>
 
           <div id="channel-narrative" class="profile-plain-box"></div>
 
           <div class="quick-row" role="group" aria-label="Contoh cepat daerah">
             <button type="button" class="filter-btn quick-cell-btn" data-h3="8568c9affffffff" aria-pressed="true" style="min-height:36px; padding:5px 10px;">#1 Maluku Utara</button>
-            <button type="button" class="filter-btn quick-cell-btn" data-h3="858c1177fffffff" aria-pressed="false" style="min-height:36px; padding:5px 10px;">#1 Risiko Penduduk (Banten)</button>
-            <button type="button" class="filter-btn quick-cell-btn" data-h3="856555d3fffffff" aria-pressed="false" style="min-height:36px; padding:5px 10px;">#1 Potensi Tsunami (Aceh)</button>
+            <button type="button" class="filter-btn quick-cell-btn" data-h3="858c1177fffffff" aria-pressed="false" style="min-height:36px; padding:5px 10px;">#1 Risiko Warga (Banten)</button>
+            <button type="button" class="filter-btn quick-cell-btn" data-h3="856555d3fffffff" aria-pressed="false" style="min-height:36px; padding:5px 10px;">#1 Tsunami (Aceh)</button>
             <button type="button" class="filter-btn quick-cell-btn" data-h3="8572f343fffffff" aria-pressed="false" style="min-height:36px; padding:5px 10px;">#20 Darat Papua</button>
           </div>
 
           <details>
-            <summary>Rincian parameter teknis</summary>
+            <summary>Lihat angka teknis (untuk referensi)</summary>
             <dl id="selected-cell-details" class="detail-dl"></dl>
           </details>
         </aside>
       </div>
     </section>
 
+    <!-- BAGIAN 4: BANDINGKAN RISIKO (5 SUDUT PANDANG) -->
     <section id="perbandingan" class="section-block" aria-labelledby="h-bandingkan">
       <div class="section-head">
-        <h2 id="h-bandingkan" class="section-title">Daftar wilayah prioritas</h2>
+        <h2 id="h-bandingkan" class="section-title">Bandingkan Peringkat dari 5 Sudut Pandang</h2>
         <p class="section-desc">
-          Pilih analisis. Klik baris untuk melihat lokasinya di peta.
+          Peringkat daerah paling rawan berubah drastis tergantung sudut pandangnya: keaktifan alam saja, ancaman ke warga padat penduduk, atau potensi tsunami. Klik baris mana saja untuk menyorot lokasinya di peta.
         </p>
       </div>
 
       <div id="priority-explanation" class="priority-explanation" aria-live="polite"></div>
       <div class="tabs-bar">
         <div class="tab-group" role="group" aria-label="Pilih sudut pandang tabel">
-          <button type="button" class="filter-btn comp-tab-btn" data-tab="srei" aria-pressed="true">Risiko penduduk (SREI)</button>
-          <button type="button" class="filter-btn comp-tab-btn" data-tab="top20" aria-pressed="false">Bahaya alam (SHI)</button>
-          <button type="button" class="filter-btn comp-tab-btn" data-tab="shaking" aria-pressed="false">Guncangan daratan</button>
-          <button type="button" class="filter-btn comp-tab-btn" data-tab="tsunami" aria-pressed="false">Kandidat tsunami</button>
-          <button type="button" class="filter-btn comp-tab-btn" data-tab="gap" aria-pressed="false">Kandidat seismic gap</button>
+          <button type="button" class="filter-btn comp-tab-btn" data-tab="srei" aria-pressed="true">Ancaman ke Warga (SREI)</button>
+          <button type="button" class="filter-btn comp-tab-btn" data-tab="top20" aria-pressed="false">Bahaya Alam Murni (SHI)</button>
+          <button type="button" class="filter-btn comp-tab-btn" data-tab="shaking" aria-pressed="false">Guncangan Daratan</button>
+          <button type="button" class="filter-btn comp-tab-btn" data-tab="tsunami" aria-pressed="false">Potensi Tsunami</button>
+          <button type="button" class="filter-btn comp-tab-btn" data-tab="gap" aria-pressed="false">Zona Menyimpan Tegangan</button>
         </div>
         <div class="table-search-wrap">
           <label for="table-search" class="sr-only">Saring baris tabel berdasarkan provinsi atau catatan</label>
@@ -664,128 +712,45 @@
               <th scope="col" class="num">Gempa Terbesar</th>
               <th scope="col" class="num">Skor Alam</th>
               <th scope="col" class="num" id="comp-metric-header">Skor Risiko</th>
-              <th scope="col">Faktor Pemicu Utama</th>
+              <th scope="col">Penyebab Utama</th>
             </tr>
           </thead>
           <tbody id="comp-tbody"></tbody>
         </table>
       </div>
-      <p id="comp-click-hint" class="panel-sub" style="margin-top:8px;">Klik salah satu baris untuk menyorot posisinya pada <a href="#peta-daerah">Peta Provinsi</a>.</p>
-      <details class="advanced-analysis"><summary>Bandingkan rata-rata bahaya antarprovinsi</summary><div id="province-comparison" class="panel province-comparison"></div></details>
+      <p id="comp-click-hint" class="panel-sub" style="margin-top:8px;">Klik salah satu baris untuk menyorot posisinya pada <a href="#peta-daerah">Peta Indonesia</a> di atas.</p>
+      <details class="advanced-analysis"><summary>Bandingkan rata-rata skor bahaya 10 provinsi teratas</summary><div id="province-comparison" class="panel province-comparison"></div></details>
     </section>
 
-    <section id="frekuensi-magnitudo" class="section-block" aria-labelledby="h-fmd">
-      <div class="section-head research-section-head">
-        <div><p class="eyebrow">Pola magnitudo</p><h2 id="h-fmd" class="section-title">Frekuensi–magnitudo gempa</h2>
-        <p class="section-desc">Jumlah gempa pada tiap interval magnitudo dan jumlah kumulatif N(≥M), dengan sumbu frekuensi logaritmik.</p></div>
-        <p class="scope-label" data-research-scope>Indonesia</p>
-      </div>
-      <div class="fmd-layout">
-        <figure class="panel research-figure">
-          <div class="figure-heading"><h3 class="panel-title">Distribusi magnitudo</h3><span class="panel-sub">Interval 0,1 magnitudo</span></div>
-          <div class="chart-scroll" tabindex="0" role="region" aria-label="Grafik yang dapat digeser untuk melihat detail"><img class="notebook-chart" id="fmd-image" src="frequency-magnitude-national.png" alt="Grafik keluaran notebook dengan frekuensi inkremental dan kumulatif, Mc operasional 4,0 dan estimasi MAXC 3,0." width="800" height="550"></div>
-          <div class="regional-chart-state" id="fmd-unavailable" hidden><h3>Distribusi wilayah belum tersedia</h3><p data-regional-note></p><button type="button" class="btn-control show-national">Tampilkan grafik nasional</button></div>
-          <figcaption class="panel-sub">Sumber grafik nasional · keluaran eksekusi notebook proyek, katalog 1960–2024.</figcaption>
-        </figure>
-        <aside class="panel fmd-reading" aria-labelledby="h-gr">
-          <h3 id="h-gr" class="panel-title">Gutenberg–Richter</h3>
-          <p class="gr-equation">log₁₀ N(≥M) = a − bM</p>
-          <p class="panel-sub">Hubungan antara magnitudo dan jumlah gempa kumulatif. Nilai b menyatakan kemiringan hubungan pada grafik semi-log.</p>
-          <dl class="research-facts">
-            <div><dt>b-value baseline nasional</dt><dd>0,7014</dd></div>
-            <div><dt>Mc operasional nasional</dt><dd>4,0</dd></div>
-            <div><dt>Mc estimasi MAXC</dt><dd>3,0</dd></div>
-          </dl>
-          <p class="research-note">Garis hasil pemodelan Gutenberg–Richter akan ditambahkan bersama ekspor data numerik. Grafik ini menampilkan keluaran observasi yang tersedia di notebook.</p>
-          <details><summary>Membaca grafik</summary><p>Kurva inkremental menghitung gempa pada setiap interval magnitudo. Kurva kumulatif menghitung seluruh gempa dengan magnitudo yang sama atau lebih besar. Garis Mc menandai ambang yang dipakai untuk estimasi baseline.</p></details>
-        </aside>
-      </div>
-    </section>
-
-    <section id="pola-waktu" class="section-block" aria-labelledby="h-temporal">
-      <div class="section-head research-section-head"><div><p class="eyebrow">Pola pencatatan</p><h2 id="h-temporal" class="section-title">Aktivitas gempa sepanjang waktu</h2><p class="section-desc">Tren jumlah kejadian tahunan untuk M &lt; 4,5, M ≥ 4,5, dan M ≥ 6,0.</p></div><p class="scope-label" data-research-scope>Indonesia</p></div>
-      <figure class="panel research-figure">
-        <div class="chart-scroll" tabindex="0" role="region" aria-label="Grafik yang dapat digeser untuk melihat detail"><img class="notebook-chart" id="temporal-image" src="temporal-national.png" alt="Grafik keluaran notebook tentang tren tahunan gempa kecil, gempa M minimal 4,5, dan gempa M minimal 6,0 selama 1960–2024." width="1500" height="460" loading="lazy"></div>
-        <div class="regional-chart-state" id="temporal-unavailable" hidden><h3>Tren tahunan wilayah belum tersedia</h3><p data-regional-note></p><button type="button" class="btn-control show-national">Tampilkan grafik nasional</button></div>
-        <figcaption class="panel-sub">Perubahan jumlah kejadian tercatat juga dipengaruhi cakupan jaringan pengamatan. Grafik berasal dari hasil notebook.</figcaption>
-      </figure>
-    </section>
-
-    <!-- BAGIAN 4: BANDINGKAN RISIKO (4 SUDUT PANDANG) -->
-
-
-    <!-- BAGIAN 2: CARA KERJA SINGKAT (SIAP PRESENTASI) -->
-    <section id="penggunaan" class="section-block" aria-labelledby="h-penggunaan">
-      <div class="section-head"><h2 id="h-penggunaan" class="section-title">Penggunaan hasil</h2><p class="section-desc">Panduan awal bagi perencanaan mitigasi dan kajian lanjutan.</p></div>
-      <div class="grid-2 use-grid">
-        <article class="panel"><h3 class="panel-title">BNPB dan BPBD</h3><p>Gunakan prioritas penduduk dan kandidat tsunami untuk menyaring lokasi edukasi, latihan evakuasi, serta kajian penempatan logistik. Penetapan jalur dan sirene memerlukan peta evakuasi serta kajian tsunami setempat.</p></article>
-        <article class="panel"><h3 class="panel-title">Pemda dan PUPR</h3><p>Bandingkan petak daratan yang aktif dengan wilayah padat penduduk sebagai masukan evaluasi tata ruang dan bangunan. Keputusan PBG serta desain struktur membutuhkan standar dan kajian teknis yang berlaku.</p></article>
-        <article class="panel"><h3 class="panel-title">BMKG dan peneliti</h3><p>Telusuri kandidat seismic gap untuk menilai kebutuhan pengamatan tambahan. Gunakan grafik magnitudo dan uji sensitivitas untuk memeriksa kelengkapan serta perbedaan skala katalog.</p></article>
-        <article class="panel"><h3 class="panel-title">Pengembang infrastruktur dan asuransi</h3><p>Pakai grid sekitar 253 km² untuk penyaringan awal area yang perlu dikaji. Penilaian tapak rumah sakit, pembangkit, jalan tol, atau kerugian properti membutuhkan kondisi tanah, aset, serta kerentanan bangunan.</p></article>
-      </div>
-    </section>
-
-    <section id="cara-kerja" class="section-block" aria-labelledby="h-alur">
-      <div class="section-head">
-        <h2 id="h-alur" class="section-title">Bagaimana Peta Ini Dibuat?</h2>
-        <p class="section-desc">
-          Pengelompokan berbasis jarak seperti K-Means menghasilkan gugus berbentuk bulat, padahal jalur patahan Indonesia membentang memanjang dan melengkung. Pembagian grid heksagon seragam menghindari distorsi bentuk tersebut dalam 4 tahap.
-        </p>
-      </div>
-
-      <div class="steps-row">
-        <div class="step-card">
-          <span class="step-badge">Tahap 1</span>
-          <h3>Saring Data 1960 s.d. 2024</h3>
-          <p>Menyaring 322.961 catatan historis menjadi <strong>314.023 gempa</strong> era alat pengukur modern.</p>
-        </div>
-        <div class="step-card">
-          <span class="step-badge">Tahap 2</span>
-          <h3>Bagi Jadi 7.017 Sarang Lebah</h3>
-          <p>Setiap gempa dipetakan ke heksagon Uber H3 (~253 km&sup2;) yang dipisahkan mana darat (39,3%) dan mana laut (60,7%).</p>
-        </div>
-        <div class="step-card">
-          <span class="step-badge">Tahap 3</span>
-          <h3>Hitung Skor 4 Indikator</h3>
-          <p>Menilai setiap petak pada skala 0 s.d. 100 dari frekuensi gempa, rasio kedalaman dangkal, tegangan kerak, dan magnitudo maksimum.</p>
-        </div>
-        <div class="step-card">
-          <span class="step-badge">Tahap 4</span>
-          <h3>Validasi &amp; Analisis Lanjutan</h3>
-          <p>Menggabungkan kepadatan penduduk BPS, menyaring 58,3% gempa susulan, dan mengkalibrasi magnitudo gempa raksasa.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- BAGIAN 5: VALIDASI GEMPA NYATA, BATASAN & SONTEKAN PRESENTASI -->
-      <div class="callout-strip">
-        <div class="callout-card">
-          <strong>Proporsi Gempa Susulan (58,3%)</strong>
-          <p>Dari 314.017 gempa valid waktu, 41,7% adalah gempa utama dan 58,3% gempa susulan. Pemisahan gempa susulan menggeser 10 dari 20 petak pada daftar Top-20.</p>
-        </div>
-        <div class="callout-card">
-          <strong>Pengaruh Penambahan Sensor Pasca-2005</strong>
-          <p>Catatan gempa kecil (M &lt; 4,5) naik hingga ~35.000/tahun karena perluasan jaringan sensor modern. Pada ambang M &ge; 4,5, kenaikan laju tahunan pasca-2005 tertinggi tercatat di Sumatera Barat (8,86x), Sumatera Utara (6,70x), dan Aceh (4,71x).</p>
-        </div>
-      </div>
-
+    <!-- BAGIAN 5: BUKTI, VALIDASI & BATASAN -->
     <section id="validasi" class="section-block" aria-labelledby="h-validasi">
       <div class="section-head">
-        <h2 id="h-validasi" class="section-title">Validasi dengan Enam Gempa Bersejarah</h2>
+        <h2 id="h-validasi" class="section-title">Bukti Validasi &amp; Ketahanan Hasil</h2>
         <p class="section-desc">
-          Posisi enam gempa besar di Indonesia diuji untuk memastikan skor petak pada model selaras dengan catatan sejarah.
+          Kami menguji peta ini terhadap 6 gempa besar yang pernah melanda Indonesia dan melakukan 5 pengujian ketahanan untuk memastikan skornya bukan kebetulan.
         </p>
       </div>
 
+      <div class="callout-strip">
+        <div class="callout-card">
+          <strong>Lebih dari Separuh Catatan Adalah Gempa Susulan (58,3%)</strong>
+          <p>Dari 314.017 gempa berwaktu valid, 41,7% adalah gempa induk dan 58,3% gempa susulan. Saat gempa susulan dipisahkan, 10 dari 20 peringkat teratas bergeser, sementara tren wilayah rawan secara nasional tetap konsisten (&rho; = 0,87).</p>
+        </div>
+        <div class="callout-card">
+          <strong>Lonjakan Catatan Gempa Pasca-2005</strong>
+          <p>Gempa kecil (M &lt; 4,5) melonjak hingga ~35.000/tahun karena penambahan sensor modern. Pada batas adil M &ge; 4,5, kenaikan aktivitas pasca-2005 tertinggi terjadi di Sumatera Barat (8,86x), Sumatera Utara (6,70x), dan Aceh (4,71x).</p>
+        </div>
+      </div>
+
+      <h3 style="margin:18px 0 8px; font-size:18px;">Cek Posisi Enam Gempa Besar Sejarah Indonesia</h3>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Tabel validasi enam gempa besar Indonesia">
         <table>
           <thead>
             <tr>
               <th scope="col">Kejadian Gempa</th>
               <th scope="col" class="num">Magnitudo Literatur</th>
-              <th scope="col" class="num">Skor di Katalog</th>
-              <th scope="col">Catatan Skala Data</th>
+              <th scope="col" class="num">Tercatat di Katalog</th>
+              <th scope="col">Catatan Audit Data</th>
               <th scope="col" class="num">Skor Petak</th>
               <th scope="col">Kesesuaian pada Peta</th>
             </tr>
@@ -794,84 +759,195 @@
         </table>
       </div>
 
-      <h3 style="margin:24px 0 8px; font-size:18px;">Ringkasan Lima Uji Ketahanan Model (Sensitivitas)</h3>
+      <h3 style="margin:24px 0 8px; font-size:18px;">Ringkasan Lima Uji Ketahanan Model</h3>
       <p class="section-desc" style="margin-bottom:12px;">
-        Lima eksperimen dilakukan untuk memastikan peringkat kerawanan tetap stabil meskipun parameter batas, data kedalaman default, skala magnitudo, maupun gempa susulan diubah.
+        Lima percobaan dilakukan untuk memastikan daftar wilayah paling rawan tetap konsisten meski batas data, kedalaman default, skala magnitudo, maupun gempa susulan diubah.
       </p>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Tabel ringkasan lima uji sensitivitas model" style="margin-bottom:24px;">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Tabel ringkasan lima uji sensitivitas model" style="margin-bottom:20px;">
         <table>
           <thead>
             <tr>
               <th scope="col">Pengujian</th>
-              <th scope="col">Variasi yang Diuji</th>
+              <th scope="col">Apa yang Diuji</th>
               <th scope="col" class="num">Kestabilan Top-20</th>
-              <th scope="col">Kesimpulan Utama</th>
+              <th scope="col">Kesimpulan Sederhana</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Uji A: Ambang Minimum Gempa</strong></td>
-              <td><code>N_min = 5, 10, 20</code> gempa per petak</td>
+              <td><strong>Uji A: Batas Minimum Gempa</strong></td>
+              <td>Mengubah syarat minimal 5, 10, atau 20 gempa per petak</td>
               <td class="num"><strong>20 / 20 bertahan</strong></td>
-              <td><code>N_min = 10</code> menjaga keseimbangan terbaik antara cakupan 7.017 petak dan nilai <em>b</em> terukur (76,1%).</td>
+              <td>Syarat minimal 10 gempa paling seimbang antara cakupan 7.017 petak dan kestabilan data.</td>
             </tr>
             <tr>
-              <td><strong>Uji B: Hapus Kedalaman Default</strong></td>
-              <td>Membuang 94.957 gempa di <code>10 km &amp; 35 km</code> (30,24%)</td>
+              <td><strong>Uji B: Buang Kedalaman Patokan</strong></td>
+              <td>Menghapus 94.957 gempa berkedalaman default 10 km &amp; 35 km (30,24%)</td>
               <td class="num"><strong>20 / 20 bertahan</strong></td>
-              <td>Seluruh 20 petak teratas tetap identik; skor SHI hanya bergeser tipis (-0,003 s.d. -0,010).</td>
+              <td>Seluruh 20 petak teratas tidak berubah; skor hanya bergeser sangat tipis (-0,3 s.d. -1,0 poin).</td>
             </tr>
             <tr>
-              <td><strong>Uji C: Skala &amp; Kalibrasi Magnitudo</strong></td>
-              <td>Konversi Scordilis (2006) &amp; kalibrasi 7 gempa GCMT</td>
+              <td><strong>Uji C: Kalibrasi Skala Magnitudo</strong></td>
+              <td>Konversi skala Scordilis &amp; kalibrasi 7 gempa raksasa (GCMT)</td>
               <td class="num"><strong>18 / 20 bertahan</strong></td>
-              <td>Korelasi peringkat Spearman &rho; = 0,9779; kalibrasi gempa raksasa memperjelas 74 petak potensi tsunami.</td>
+              <td>Peringkat sangat stabil (&rho; = 0,98) dan berhasil memunculkan 74 petak potensi tsunami secara akurat.</td>
             </tr>
             <tr>
-              <td><strong>Uji D: Resolusi Ukuran Heksagon</strong></td>
-              <td>Resolusi 4 (1.770 km&sup2;), Res 5 (253 km&sup2;), Res 6 (36 km&sup2;)</td>
+              <td><strong>Uji D: Ukuran Petak Sarang Lebah</strong></td>
+              <td>Membandingkan petak besar (1.770 km&sup2;), sedang (253 km&sup2;), dan kecil (36 km&sup2;)</td>
               <td class="num"><strong>Konsisten di Laut Maluku</strong></td>
-              <td>Res 6 terlalu kecil (nilai <em>b</em> terukur anjlok ke 31,3%); Res 5 memberi detail regional yang stabil.</td>
+              <td>Petak 253 km&sup2; (Resolusi 5) paling pas: cukup detail tanpa kehilangan terlalu banyak data per petak.</td>
             </tr>
             <tr>
-              <td><strong>Uji E: Pemisahan Gempa Susulan</strong></td>
-              <td>Declustering Gardner-Knopoff (41,7% induk vs 58,3% susulan)</td>
+              <td><strong>Uji E: Pisahkan Gempa Susulan</strong></td>
+              <td>Memisahkan 58,3% gempa susulan (metode Gardner-Knopoff)</td>
               <td class="num"><strong>10 / 20 bertahan (&rho; = 0,87)</strong></td>
-              <td>Separuh peringkat frekuensi dipengaruhi ekor gempa susulan; terdeteksi 1.205 petak kandidat <em>Seismic Gap</em>.</td>
+              <td>Separuh peringkat murni dipengaruhi ekor gempa susulan, dan ditemukan 1.205 petak zona menyimpan tegangan.</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-<details class="panel"><summary>Glosarium</summary><dl><dt><strong>Magnitudo (M)</strong></dt><dd>Ukuran besarnya sumber gempa. Dampak guncangan di suatu lokasi juga dipengaruhi jarak, kedalaman, dan kondisi tanah.</dd><dt><strong>Petak H3</strong></dt><dd>Unit analisis berbentuk heksagon dengan luas rata-rata sekitar 253 km². Satu provinsi mencakup banyak petak.</dd><dt><strong>Mc</strong></dt><dd>Ambang kelengkapan magnitudo yang dipakai saat menghitung pola frekuensi–magnitudo dan nilai b.</dd><dt><strong>b-value</strong></dt><dd>Parameter hubungan jumlah gempa dan magnitudo. Nilai b yang lebih rendah menunjukkan proporsi gempa besar relatif lebih tinggi pada data yang dianalisis.</dd></dl></details>
-      <h3 style="margin:24px 0 10px; font-size:18px;">Batasan Data dan Metodologi</h3>
+      <details class="panel tech-charts-details">
+        <summary>Lihat Grafik Teknis Notebook (Distribusi Magnitudo &amp; Tren Tahun 1960 s.d. 2024)</summary>
+        <div class="tech-charts-stack">
+          <section id="frekuensi-magnitudo" aria-labelledby="h-fmd">
+            <div class="section-head research-section-head">
+              <div>
+                <h4 id="h-fmd" class="panel-title" style="margin-bottom:4px;">Grafik 1: Sebaran Kekuatan Gempa (Gutenberg-Richter)</h4>
+                <p class="panel-sub" style="margin:0;">Memperlihatkan perbandingan jumlah gempa kecil terhadap gempa besar, sekaligus bukti pemilihan batas analisis M &ge; 4,0.</p>
+              </div>
+              <p class="scope-label" data-research-scope>Indonesia</p>
+            </div>
+            <div class="fmd-layout">
+              <figure class="panel research-figure">
+                <div class="figure-heading"><span class="panel-title">Distribusi magnitudo nasional</span><span class="panel-sub">Interval 0,1 magnitudo</span></div>
+                <div class="chart-scroll" tabindex="0" role="region" aria-label="Grafik distribusi magnitudo"><img class="notebook-chart" id="fmd-image" src="frequency-magnitude-national.png" alt="Grafik distribusi frekuensi dan magnitudo gempa Indonesia dengan batas kelengkapan Mc 4,0 dan MAXC 3,0." width="800" height="550"></div>
+                <div class="regional-chart-state" id="fmd-unavailable" hidden><h3>Grafik khusus provinsi belum tersedia</h3><p data-regional-note></p><button type="button" class="btn-control show-national">Tampilkan grafik nasional</button></div>
+                <figcaption class="panel-sub">Keluaran langsung notebook analisis pada 314.023 gempa (1960 s.d. 2024).</figcaption>
+              </figure>
+              <aside class="panel fmd-reading" aria-labelledby="h-gr">
+                <h4 id="h-gr" class="panel-title">Cara Baca Grafik dalam 3 Poin</h4>
+                <p class="panel-sub" style="margin-bottom:10px;">Inti grafik ini: membuktikan kenapa analisis kita mulai menghitung gempa dari <strong>M 4,0 ke atas</strong>.</p>
+                <ol class="chart-guide-list">
+                  <li>
+                    <strong>1. Kenapa titik biru melengkung turun di sisi kiri (M 0 s.d. 3)?</strong>
+                    Bukan karena gempa kecil jarang terjadi, melainkan sensor zaman dulu belum cukup peka menangkap gempa yang sangat kecil.
+                  </li>
+                  <li>
+                    <strong>2. Kenapa ada garis putus merah di M 4,0?</strong>
+                    Mulai dari M 4,0 ke kanan, titik oranye turun lurus rapi. Artinya data gempa mulai M 4,0 ke atas sudah tercatat lengkap dan adil untuk dihitung.
+                  </li>
+                  <li>
+                    <strong>3. Arti titik oranye vs. garis abu-abu M 5,5</strong>
+                    Titik oranye adalah total gempa dari kekuatan itu ke atas; lekukan tipis di M 5,5 adalah efek campuran skala alat lama dan baru.
+                  </li>
+                </ol>
+                <p class="chart-scale-note">
+                  <strong>Terjemahan angka sisi kiri:</strong> <code>10<sup>1</sup></code> = 10 gempa, <code>10<sup>2</sup></code> = 100, <code>10<sup>3</sup></code> = 1.000, <code>10<sup>4</sup></code> = 10.000, dan <code>10<sup>5</sup></code> = 100.000 gempa.
+                </p>
+                <details>
+                  <summary>Rumus &amp; angka teknis</summary>
+                  <p class="gr-equation" style="margin:10px 0; padding:10px; font-size:17px;">log&#8321;&#8320; N(&ge;M) = a - bM</p>
+                  <dl class="research-facts" style="margin:8px 0 0;">
+                    <div><dt>Nilai b nasional</dt><dd>0,7014</dd></div>
+                    <div><dt>Batas dipakai (Mc)</dt><dd>4,0</dd></div>
+                    <div><dt>Estimasi MAXC</dt><dd>3,0</dd></div>
+                  </dl>
+                </details>
+              </aside>
+            </div>
+          </section>
+
+          <section id="pola-waktu" aria-labelledby="h-temporal">
+            <div class="section-head research-section-head">
+              <div>
+                <h4 id="h-temporal" class="panel-title" style="margin-bottom:4px;">Grafik 2: Tren Jumlah Gempa per Tahun (1960 s.d. 2024)</h4>
+                <p class="panel-sub" style="margin:0;">Memisahkan lonjakan gempa kecil akibat penambahan sensor modern (M &lt; 4,5) dari tren gempa sedang dan kuat (M &ge; 4,5 dan M &ge; 6,0).</p>
+              </div>
+              <p class="scope-label" data-research-scope>Indonesia</p>
+            </div>
+            <figure class="panel research-figure">
+              <div class="chart-scroll" tabindex="0" role="region" aria-label="Grafik tren gempa tahunan"><img class="notebook-chart" id="temporal-image" src="temporal-national.png" alt="Grafik tren tahunan gempa kecil, gempa M minimal 4,5, dan gempa M minimal 6,0 selama 1960 sampai 2024." width="1500" height="460" loading="lazy"></div>
+              <div class="regional-chart-state" id="temporal-unavailable" hidden><h3>Grafik tren khusus provinsi belum tersedia</h3><p data-regional-note></p><button type="button" class="btn-control show-national">Tampilkan grafik nasional</button></div>
+              <div class="chart-takeaways">
+                <div>
+                  <strong>Kenapa garis ungu (kiri) melonjak tajam setelah 2005?</strong>
+                  Bukan karena bumi tiba-tiba jauh lebih sering gempa, melainkan karena jaringan sensor modern makin banyak dan sanggup merekam ribuan gempa kecil (M &lt; 4,5).
+                </div>
+                <div>
+                  <strong>Apa arti garis oranye &amp; batang merah (kanan)?</strong>
+                  Untuk gempa bermakna (M &ge; 4,5) dan gempa besar (M &ge; 6,0), lajunya jauh lebih stabil. Indonesia mencatat sekitar 10 sampai 35 gempa kuat (M &ge; 6,0) setiap tahunnya.
+                </div>
+              </div>
+            </figure>
+          </section>
+        </div>
+      </details>
+
+      <details class="panel tech-charts-details">
+        <summary>Kamus Istilah Singkat (Bahasa Sehari-hari)</summary>
+        <dl style="margin:12px 0 0; display:grid; gap:10px;">
+          <div><dt><strong>Petak Sarang Lebah (Uber H3)</strong></dt><dd style="margin:2px 0 0; color:var(--ink-muted);">Pembagian peta Indonesia menjadi ribuan segi enam berukuran sama (~253 km&sup2; atau sekitar setengah luas Jakarta) agar perbandingan antarwilayah adil.</dd></div>
+          <div><dt><strong>Skor Bahaya Alam (SHI) vs. Ancaman ke Warga (SREI)</strong></dt><dd style="margin:2px 0 0; color:var(--ink-muted);">SHI hanya menilai seberapa aktif gempanya. SREI menggabungkan keaktifan gempa dengan kepadatan penduduk BPS dan posisi darat/laut.</dd></div>
+          <div><dt><strong>Tegangan Batuan (Nilai b)</strong></dt><dd style="margin:2px 0 0; color:var(--ink-muted);">Perbandingan gempa besar terhadap gempa kecil. Semakin kecil angkanya (di bawah 0,75), semakin tinggi indikasi tekanan batuan di area tersebut.</dd></div>
+          <div><dt><strong>Batas Magnitudo (Mc = 4,0)</strong></dt><dd style="margin:2px 0 0; color:var(--ink-muted);">Ambang kekuatan gempa minimal yang dihitung agar daerah dengan sedikit sensor tidak terlihat sepi secara keliru.</dd></div>
+        </dl>
+      </details>
+
+      <h3 style="margin:24px 0 10px; font-size:18px;">Empat Batasan yang Perlu Diketahui</h3>
       <div class="grid-2">
         <div class="panel">
-          <h4 class="panel-title">1. Pemetaan spasial, bukan prediksi waktu</h4>
-          <p style="margin:0; font-size:14px; color:var(--ink-muted);">
-            Indeks ini mengukur tingkat kerawanan wilayah berdasarkan data historis 1960 s.d. 2024, dan tidak memprediksi tanggal atau jam kejadian gempa berikutnya.
+          <h4 class="panel-title">1. Peta kerawanan wilayah, bukan peramal tanggal</h4>
+          <p style="margin:0; font-size:13.5px; color:var(--ink-muted);">
+            Dashboard ini memetakan daerah mana yang paling rawan berdasarkan catatan 1960 s.d. 2024, bukan meramal tanggal atau jam gempa berikutnya.
           </p>
         </div>
         <div class="panel">
-          <h4 class="panel-title">2. Kedalaman default pada 30,24% catatan</h4>
-          <p style="margin:0; font-size:14px; color:var(--ink-muted);">
-            Sebanyak 30,24% gempa memiliki nilai kedalaman tetap <strong>10 km atau 35 km</strong> saat stasiun gagal melakukan inversi kedalaman. Uji sensitivitas dengan mengeluarkan data ini mempertahankan seluruh 20 sel teratas.
+          <h4 class="panel-title">2. Kedalaman patokan pada 30,24% catatan</h4>
+          <p style="margin:0; font-size:13.5px; color:var(--ink-muted);">
+            Sebanyak 30,24% gempa tertulis persis <strong>10 km atau 35 km</strong> saat sensor gagal menghitung kedalaman pasti. Uji ketahanan membuktikan 20 petak teratas tetap sama saat data ini dibuang.
           </p>
         </div>
         <div class="panel">
-          <h4 class="panel-title">3. Saturasi skala magnitudo sebelum 2010</h4>
-          <p style="margin:0; font-size:14px; color:var(--ink-muted);">
-            Skala gelombang badan mengalami saturasi pada gempa raksasa (Aceh 2004 Mw 9,1 tercatat M 7,1). Pada analisis potensi tsunami, tujuh gempa utama telah dikalibrasi dengan rujukan global GCMT/USGS.
+          <h4 class="panel-title">3. Batas alat ukur lama sebelum 2010</h4>
+          <p style="margin:0; font-size:13.5px; color:var(--ink-muted);">
+            Alat lama mentok pada gempa raksasa (Aceh 2004 Mw 9,1 tertulis M 7,1 di katalog). Untuk analisis tsunami, 7 gempa terbesar sudah dikalibrasi memakai rujukan global GCMT/USGS.
           </p>
         </div>
         <div class="panel">
-          <h4 class="panel-title">4. Sebaran gempa susulan di sepanjang patahan</h4>
-          <p style="margin:0; font-size:14px; color:var(--ink-muted);">
-            Gempa Aceh 2004 merobek segmen sepanjang ~1.300 km sehingga ribuan gempa susulannya tersebar ke puluhan petak H3 (~17 km), tidak terkumpul di satu titik episentrum awal.
+          <h4 class="panel-title">4. Gempa susulan tersebar di sepanjang patahan</h4>
+          <p style="margin:0; font-size:13.5px; color:var(--ink-muted);">
+            Gempa Aceh 2004 merobek patahan sepanjang ~1.300 km sehingga ribuan gempa susulannya tersebar ke puluhan petak heksagon (~17 km), tidak menumpuk di satu titik awal.
           </p>
         </div>
       </div>
+    </section>
 
+    <!-- BAGIAN 6: SIAPA PENGGUNANYA -->
+    <section id="penggunaan" class="section-block" aria-labelledby="h-penggunaan">
+      <div class="section-head">
+        <h2 id="h-penggunaan" class="section-title">Siapa yang Memakai Informasi Ini?</h2>
+        <p class="section-desc">Hasil pemetaan per petak ~253 km&sup2; ini menjadi panduan awal prioritas mitigasi bagi 4 pihak utama.</p>
+      </div>
+      <div class="grid-2 use-grid">
+        <article class="panel">
+          <h3 class="panel-title">BNPB &amp; BPBD</h3>
+          <p>Menentukan prioritas daerah edukasi warga, penempatan logistik darurat (Banten, Jawa Barat, Bali, DIY), serta kajian jalur dan sirene evakuasi di 74 petak laut kandidat tsunami (Aceh, Bengkulu, Sumatera Barat).</p>
+        </article>
+        <article class="panel">
+          <h3 class="panel-title">Pemda &amp; Kementerian PUPR</h3>
+          <p>Menjadi masukan evaluasi tata ruang dan pengetatan standar bangunan tahan gempa pada petak daratan aktif yang padat permukiman.</p>
+        </article>
+        <article class="panel">
+          <h3 class="panel-title">BMKG &amp; Peneliti Kebumian</h3>
+          <p>Menjadikan daftar 1.205 petak kandidat <em>seismic gap</em> sebagai prioritas pemeriksaan jaringan sensor, sekaligus acuan audit bias katalog pra-2010.</p>
+        </article>
+        <article class="panel">
+          <h3 class="panel-title">Pengembang Infrastruktur &amp; Asuransi</h3>
+          <p>Menyaring profil risiko lokasi per area kecil (~253 km&sup2;) sebelum kajian tapak rumah sakit, pembangkit listrik, jalan tol, maupun penilaian risiko properti.</p>
+        </article>
+      </div>
     </section>
 
     <footer class="site-footer">
@@ -1151,7 +1227,7 @@
             <h3 class="region-card-title">${provObj.province}</h3>
             <span class="tag">Belum ada petak yang lolos saringan</span>
           </div>
-          <p style="margin:0; font-size:14px;">Mencakup <em>${cities}</em>. Belum ada petak yang mencapai minimal 10 catatan gempa lokal dalam data 1960–2024. Saringan ini tidak cukup untuk menyimpulkan tingkat keamanan suatu wilayah.</p>
+          <p style="margin:0; font-size:14px;">Mencakup <em>${cities}</em>. Belum ada petak yang mencapai minimal 10 catatan gempa lokal dalam data 1960 s.d. 2024. Saringan ini tidak cukup untuk menyimpulkan tingkat keamanan suatu wilayah.</p>
         `;
         return;
       }
@@ -1303,7 +1379,7 @@
         compMetricHeader.textContent = "Skor Kandidat";
         rows = RISK_TABLES.tsunami;
       } else {
-        compCaption.textContent = "Sepuluh contoh dari 1.205 kandidat berdasarkan b terukur < 0,75, riwayat M ≥ 5,5, dan tanpa catatan M ≥ 6,0 pada 2005–2024. Urutan ini bukan peringkat waktu kejadian gempa.";
+        compCaption.textContent = "Sepuluh contoh dari 1.205 kandidat berdasarkan b terukur < 0,75, riwayat M ≥ 5,5, dan tanpa catatan M ≥ 6,0 pada 2005 s.d. 2024. Urutan ini bukan peringkat waktu kejadian gempa.";
         compMetricHeader.textContent = "Skor Alam";
         rows = RISK_TABLES.gap;
       }

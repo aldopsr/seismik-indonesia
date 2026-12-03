@@ -28,9 +28,9 @@ function renderResearchLayer() {
     path.style.fill = researchCellColor(window.SEISMIC_CELLS[index], layer);
   });
   const labels = {
-    shi: ['SHI < 25', '25–<50', '50–<75', '≥75'],
-    events: ['<50 gempa', '50–99', '100–199', '200–499', '≥500'],
-    b: ['b < 0,75', '0,75–<1', '1–<1,25', '1,25–<1,5', '≥1,5']
+    shi: ['Rendah (< 25)', 'Sedang (25 s.d. 49)', 'Tinggi (50 s.d. 74)', 'Sangat Tinggi (≥ 75)'],
+    events: ['< 50 gempa', '50 s.d. 99', '100 s.d. 199', '200 s.d. 499', '≥ 500 gempa'],
+    b: ['Tegangan tinggi (b < 0,75)', '0,75 s.d. 0,99', 'Normal (1,0 s.d. 1,24)', '1,25 s.d. 1,49', 'Rendah (≥ 1,5)']
   };
   researchLegend.replaceChildren();
   labels[layer].forEach((label, index) => {
@@ -81,7 +81,7 @@ window.SEISMIC_CELLS.forEach(cell => {
   polygon.classList.add('research-cell');
   polygon.setAttribute('d', `M${coordinates.join(' ')}z`);
   const title = document.createElementNS(svgNamespace, 'title');
-  title.textContent = `${cell[1]} · SHI ${fmtDec(cell[8], 1)}/100 · ${fmtInt(cell[3])} gempa · b ${cell[7] ? fmtDec(cell[6], 2) : 'tidak terukur'}`;
+  title.textContent = `Skor Bahaya ${fmtDec(cell[8], 1)}/100 · ${fmtInt(cell[3])} gempa · Tegangan (nilai b) ${cell[7] ? fmtDec(cell[6], 2) : 'estimasi'} · Petak ${cell[1]}`;
   polygon.append(title);
   researchPaths.append(polygon);
 });
@@ -91,8 +91,8 @@ document.querySelectorAll('.show-national').forEach(button => button.addEventLis
 
 const provinceComparison = document.getElementById('province-comparison');
 provinceComparison.innerHTML = `
-  <div class="figure-heading"><h3 class="panel-title">Rata-rata SHI per provinsi</h3><span class="panel-sub">Sepuluh nilai tertinggi · skala 0–100</span></div>
-  <p class="panel-sub">Pilih batang untuk menyorot peta wilayah. Rata-rata dihitung atas sel H3 aktif yang dikelompokkan ke provinsi pada data proyek.</p>
+  <div class="figure-heading"><h3 class="panel-title">Rata-rata skor bahaya per provinsi</h3><span class="panel-sub">10 provinsi tertinggi · skala 0 s.d. 100</span></div>
+  <p class="panel-sub">Klik salah satu batang provinsi untuk memperbesar posisinya di peta di atas.</p>
   <div class="province-bars"></div>
 `;
 const provinceBars = provinceComparison.querySelector('.province-bars');
@@ -126,34 +126,34 @@ renderResearchScope();
 function renderPriorityExplanation() {
   const explanations = {
     top20: {
-      title: 'Bahaya alam (SHI)',
-      meaning: 'Maluku Utara mendominasi Top-20. Peringkat menggabungkan empat indikator, sehingga jumlah gempa saja belum menentukan urutan.',
-      action: 'Gunakan daftar ini untuk memilih wilayah kajian aktivitas gempa. Pilih baris untuk melihat lokasi dan komponen skornya.',
-      limit: 'SHI menggambarkan bahaya relatif dari katalog. Dampak pada warga bergantung pula pada paparan dan kerentanan.'
+      title: 'Bahaya Alam Murni (Skor SHI)',
+      meaning: 'Mengukur seberapa aktif alam berguncang tanpa melihat jumlah penduduk. Maluku Utara mendominasi 17 dari 20 petak teratas, mayoritas di wilayah laut.',
+      action: 'Dipakai untuk memetakan titik pertemuan lempeng paling aktif di Indonesia. Klik baris tabel untuk melihat lokasinya di peta.',
+      limit: 'Belum memperhitungkan kepadatan penduduk maupun jenis bangunan di permukaan.'
     },
     srei: {
-      title: 'Risiko penduduk (SREI)',
-      meaning: 'SREI menggabungkan skor bahaya, kepadatan penduduk BPS, dan bobot lokasi darat atau laut. Karena itu prioritas dapat bergeser ke Jawa dan Bali.',
-      action: 'BNPB, BPBD, dan pemda dapat memakai daftar ini untuk menyaring lokasi kajian kesiapsiagaan, edukasi, dan kebutuhan logistik.',
-      limit: 'Indeks ini belum menghitung kerentanan bangunan, jumlah korban, atau kerugian ekonomi. Kepadatan penduduk memakai angka provinsi.'
+      title: 'Ancaman ke Warga Padat Penduduk (Skor SREI)',
+      meaning: 'Menggabungkan keaktifan gempa dengan kepadatan penduduk BPS dan posisi darat/laut. Hasilnya, risiko tertinggi berpindah dari Maluku Utara ke daratan padat di Banten, Jawa Barat, Bali, dan DI Yogyakarta.',
+      action: 'Membantu BNPB, BPBD, dan Pemda menentukan prioritas edukasi warga, jalur evakuasi, dan penempatan logistik darurat.',
+      limit: 'Kepadatan penduduk menggunakan rata-rata tingkat provinsi dan belum menghitung konstruksi tiap bangunan.'
     },
     tsunami: {
-      title: 'Kandidat kajian tsunami',
-      meaning: 'Sepuluh contoh berikut berasal dari 74 petak laut dengan proporsi gempa dangkal ≥ 50% dan riwayat M ≥ 6,5 setelah koreksi magnitudo rujukan.',
-      action: 'Gunakan sebagai daftar lokasi untuk kajian tsunami lanjutan, terutama di Aceh, Bengkulu, dan Sumatera Barat.',
-      limit: 'Potensi pembangkitan tsunami juga memerlukan kajian mekanisme sumber dan kondisi laut. Skor ini belum menentukan wilayah genangan atau rute evakuasi.'
+      title: 'Zona Potensi Tsunami (74 Petak Laut)',
+      meaning: 'Menyaring petak laut yang mayoritas gempanya dangkal (≥ 50%) dan pernah mengalami gempa kuat M ≥ 6,5 setelah kalibrasi gempa raksasa. Peringkat teratas ada di Aceh, Bengkulu, dan Sumatera Barat.',
+      action: 'Menjadi daftar prioritas awal untuk kajian mitigasi pesisir dan penempatan rambu evakuasi tsunami.',
+      limit: 'Tidak memodelkan tinggi gelombang atau jangkauan genangan ke darat.'
     },
     gap: {
-      title: 'Kandidat seismic gap',
-      meaning: 'Kriteria proyek memilih petak dengan b terukur < 0,75, riwayat M ≥ 5,5, dan tanpa catatan M ≥ 6,0 pada 2005–2024. Tabel menampilkan sepuluh contoh.',
-      action: 'BMKG dan peneliti dapat meninjau kelengkapan katalog, pemantauan, serta bukti geologi di sekitar lokasi.',
-      limit: 'Kriteria ini merupakan penanda untuk kajian. Konfirmasi akumulasi tegangan memerlukan data tambahan, termasuk pengukuran deformasi.'
+      title: 'Zona Menyimpan Tegangan (Kandidat Seismic Gap)',
+      meaning: 'Menampilkan contoh dari 1.205 petak yang indikasi tegangan batuannya tinggi (nilai b < 0,75) dan pernah gempa M ≥ 5,5, namun belum melepas gempa M ≥ 6,0 selama 2005 s.d. 2024.',
+      action: 'Membantu BMKG dan peneliti memilih wilayah prioritas evaluasi sensor seismograf.',
+      limit: 'Bersifat penanda awal dari data statistik katalog, bukan ramalan pasti kapan gempa terjadi.'
     },
     shaking: {
-      title: 'Guncangan daratan',
-      meaning: 'Daftar ini menyoroti petak darat dengan skor gabungan bahaya, rasio gempa dangkal, dan magnitudo maksimum.',
-      action: 'Gunakan untuk menentukan lokasi yang perlu diperiksa lebih rinci sebelum kajian bangunan atau infrastruktur.',
-      limit: 'Skor ini belum menghitung percepatan tanah atau pengaruh kondisi tanah setempat.'
+      title: 'Guncangan di Wilayah Daratan',
+      meaning: 'Khusus menyaring petak yang berada di daratan dengan kombinasi bahaya alam, gempa dangkal, dan magnitudo maksimum tinggi.',
+      action: 'Berguna sebagai acuan awal pengetatan standar bangunan tahan gempa dan evaluasi tata ruang daerah.',
+      limit: 'Belum memperhitungkan jenis tanah lunak setempat atau perhitungan percepatan tanah (PGA).'
     }
   };
   const explanation = explanations[activeTab];
