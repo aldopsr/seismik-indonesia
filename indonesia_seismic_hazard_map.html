@@ -360,7 +360,7 @@
     const PROVS = ["Aceh","Bali","Bangka Belitung","Banten","Bengkulu","DI Yogyakarta","DKI Jakarta","Gorontalo","Jambi","Jawa Barat","Jawa Tengah","Jawa Timur","Kalimantan Barat","Kalimantan Selatan","Kalimantan Tengah","Kalimantan Timur","Kalimantan Utara","Kepulauan Riau","Lampung","Maluku","Maluku Utara","Nusa Tenggara Barat","Nusa Tenggara Timur","Papua","Papua Barat","Riau","Sulawesi Barat","Sulawesi Selatan","Sulawesi Tengah","Sulawesi Tenggara","Sulawesi Utara","Sumatera Barat","Sumatera Selatan","Sumatera Utara"];
     const DRIVERS = [
       "Sering terjadi gempa",
-      "Dominan gempa dangkal (< 50 km)",
+      "Dominan gempa dangkal (≤ 70 km)",
       "Pernah terjadi gempa sangat kuat",
       "Tegangan batuan tinggi (nilai b rendah)"
     ];
@@ -482,7 +482,7 @@
         '<table class="tt-table">' +
           '<tr><th>Gempa M &ge; 4,0 (total)</th><td>' + p.nMc.toLocaleString("id-ID") + ' (' + p.tot.toLocaleString("id-ID") + ' total)</td></tr>' +
           '<tr><th>Gempa terkuat tercatat</th><td>M ' + fmtId(p.mMax, 1) + '</td></tr>' +
-          '<tr><th>Porsi gempa dangkal (&lt; 50 km)</th><td>' + p.shPct + '%</td></tr>' +
+          '<tr><th>Porsi gempa dangkal (&le; 70 km)</th><td>' + p.shPct + '%</td></tr>' +
           '<tr><th>Tegangan batuan (nilai b)</th><td>' + fmtId(p.bVal, 2) + ' (' + bTensionNote(p.bVal) + ')</td></tr>' +
           '<tr><th>Data tegangan batuan</th><td>' + bSrc + '</td></tr>' +
         '</table>' +

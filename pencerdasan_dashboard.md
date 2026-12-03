@@ -37,7 +37,7 @@ Panel kiri berisi **Peta SVG Interaktif 7.017 Petak**, panel kanan berisi **Beda
 - **Pencarian Kota / Provinsi:** Ketik nama kota atau provinsi (misalnya *Bandung*, *Aceh*, *Bali*), peta otomatis memperbesar wilayah tersebut dan menampilkan kartu ringkasan daerah.
 - **Bedah 4 Indikator (Panel Kanan):** Menampilkan 4 batang indikator (skala 0 s.d. 100) dibanding garis rata-rata Indonesia:
   1. *Seringnya gempa* (frekuensi M >= 4,0)
-  2. *Gempa dangkal* (kedalaman < 50 km, paling merusak)
+  2. *Gempa dangkal* (kedalaman ≤ 70 km, paling merusak)
   3. *Indikator nilai b* (tegangan batuan sekitar)
   4. *Gempa terbesar* (magnitudo puncak tercatat)
   Tersedia 4 tombol contoh cepat (`#1 Maluku Utara`, `#1 Risiko Warga Banten`, `#1 Tsunami Aceh`, `#20 Darat Papua`) serta lipatan *"Lihat angka teknis"* untuk referensi dosen.
